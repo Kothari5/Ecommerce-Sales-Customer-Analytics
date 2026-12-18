@@ -1,0 +1,31 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Headphones,Electronics,9747.0,7237.27
+2,Smartphone,Electronics,8906.0,6714.67
+3,Keyboard,Electronics,10240.0,6366.11
+4,Monitor,Electronics,6167.0,4402.97
+5,Power Bank,Electronics,3139.0,2279.97
+6,Speaker,Electronics,3944.0,2417.94
+7,T-Shirt,Fashion,739.0,350.12
+8,Jeans,Fashion,1611.0,1172.58
+9,Sneakers,Fashion,9907.0,5375.56
+10,Backpack,Fashion,902.0,505.36
+11,Jacket,Fashion,5978.0,3309.33
+12,Watch,Fashion,2282.0,1586.19
+13,Cookware Set,Home,10857.0,7849.26
+14,Bedsheet,Home,422.0,309.18
+15,Desk Lamp,Home,5128.0,2567.55
+16,Chair,Home,4624.0,2997.63
+17,Storage Box,Home,8104.0,4622.71
+18,Mixer,Home,1656.0,1268.96
+19,Face Wash,Beauty,1150.0,810.51
+20,Moisturizer,Beauty,11946.0,6601.57
+21,Shampoo,Beauty,9304.0,6352.62
+22,Perfume,Beauty,8330.0,4814.64
+23,Sunscreen,Beauty,11126.0,5046.09
+24,Hair Dryer,Beauty,7780.0,4037.73
+25,Fiction,Books,9139.0,4606.4
+26,Self Help,Books,6419.0,3239.99
+27,Technology,Books,5158.0,4004.74
+28,Biography,Books,10076.0,6382.84
+29,Children's Book,Books,2605.0,2023.58
+30,Cookbook,Books,10109.0,5021.41
