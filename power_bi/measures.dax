@@ -1,0 +1,27 @@
+Net Sales =
+CALCULATE(SUM(orders[sales_amount]), orders[order_status]="Delivered")
+
+Delivered Orders =
+CALCULATE(DISTINCTCOUNT(orders[order_id]), orders[order_status]="Delivered")
+
+Average Order Value = DIVIDE([Net Sales],[Delivered Orders])
+
+Estimated COGS =
+SUMX(FILTER(orders,orders[order_status]="Delivered"),
+ RELATED(products[unit_cost])*orders[quantity])
+
+Estimated Profit = [Net Sales]-[Estimated COGS]
+Profit Margin % = DIVIDE([Estimated Profit],[Net Sales])
+
+Unique Customers =
+CALCULATE(DISTINCTCOUNT(orders[customer_id]),orders[order_status]="Delivered")
+
+Average Delivery Days =
+AVERAGEX(FILTER(orders,orders[order_status]="Delivered"),
+ DATEDIFF(orders[order_date],orders[delivery_date],DAY))
+
+Orders Within 5 Days =
+CALCULATE(DISTINCTCOUNT(orders[order_id]),orders[order_status]="Delivered",
+ FILTER(orders,DATEDIFF(orders[order_date],orders[delivery_date],DAY)<=5))
+
+Delivery Within 5 Days % = DIVIDE([Orders Within 5 Days],[Delivered Orders])
